@@ -1,14 +1,14 @@
-﻿# Agentic AI â€” Curso + Sistema
+# Agentic AI â€” Curso + Sistema
 
 Curso rÃ¡pido e visual sobre **agentes de IA agentic** + sistema para criar e rodar **vÃ¡rios agentes em paralelo** direto no navegador.
 
-ðŸŒ **Online:** https://inematds.github.io/agenticbasico/v2/
+ðŸŒ **Online:** https://linnoff88-dev.github.io/arckhe-agenticbasico/v2/
 
 ## ConteÃºdo
 
 - **v1 â€” Landing visual rÃ¡pida** (`/index.html`): 5 pilares + demo do bot imobiliÃ¡rio + receita de 6 passos. ~15 min.
 - **v2 â€” Hub completo** (`/v2/index.html`):
-  - **Curso INEMA** (`/v2/curso/`) â€” 3 trilhas (Anatomia, ConstruÃ§Ã£o, OperaÃ§Ã£o), 9 mÃ³dulos, light/dark mode.
+  - **Curso ARCKHÉ** (`/v2/curso/`) â€” 3 trilhas (Anatomia, ConstruÃ§Ã£o, OperaÃ§Ã£o), 9 mÃ³dulos, light/dark mode.
   - **Sistema Arena** (`/v2/sistema.html`) â€” CRUD de agentes + arena multi-agente (2-4 em paralelo) + modo orquestraÃ§Ã£o.
 
 ## Os 5 pilares de um agente
@@ -32,14 +32,14 @@ Diagramas e conceitos de arquitetura agÃªntica usados como referÃªncia:
   - SDK Cerebrum: https://github.com/agiresearch/Cerebrum
   - Paper: https://arxiv.org/abs/2403.16971
 
-<!-- inema-backlink:v1 -->
-## Mais no INEMA.CLUB
+<!-- arckhe-backlink:v1 -->
+## Mais no ARCKHÉ
 
 - [Ficha completa deste curso](https://www.inema.club/cursos/121-agentic-basico/)
 - [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
 - [Todos os cursos](https://www.inema.club/cursos/)
-<!-- /inema-backlink:v1 -->
+<!-- /arckhe-backlink:v1 -->
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto ARCKHÉ
