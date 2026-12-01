@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Agentic AI · Curso + Sistema</title>
@@ -26,6 +27,34 @@
   .glow-y { box-shadow: 0 0 0 1px rgba(250,204,21,.15), 0 30px 80px -30px rgba(250,204,21,.4); }
   .glow-s { box-shadow: 0 0 0 1px rgba(56,189,248,.15), 0 30px 80px -30px rgba(56,189,248,.4); }
   .pill { font-family: ui-monospace, "JetBrains Mono", monospace; }
+
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
 </style>
 </head>
 <body class="bg-ink text-gray-100 dark">
@@ -41,7 +70,7 @@
       <a href="v1/index.html" class="px-3 py-2 rounded hover:bg-white/5">v1 · visual</a>
       <a href="v2/index.html" class="px-3 py-2 rounded hover:bg-white/5">v2 · completo</a>
       <a href="v2/sistema.html" class="px-3 py-2 rounded bg-yellow-400 text-black font-semibold hover:bg-yellow-300">Sistema →</a>
-      <a href="https://inema.club" target="_blank" rel="noopener" class="px-3 py-2 rounded text-sky-400 hover:bg-sky-400/10">INEMA.CLUB ↗</a>
+      <a href="https://linnoff88-dev.github.io/arckhe-agenticbasico" target="_blank" rel="noopener" class="px-3 py-2 rounded text-sky-400 hover:bg-sky-400/10">ARCKHÉ AI ↗</a>
     </div>
   </div>
 </nav>
@@ -126,7 +155,7 @@
           <span class="chip bg-sky-400/10 text-sky-400 border border-sky-400/30">~3h · 9 módulos</span>
         </div>
         <p class="text-gray-400 mt-5">
-          Hub que reúne o curso INEMA em 3 trilhas (Anatomia, Construção, Operação)
+          Hub que reúne o curso ARCKHÉ AI em 3 trilhas (Anatomia, Construção, Operação)
           + sistema multi-agente pra rodar vários ao mesmo tempo.
         </p>
         <ul class="mt-5 space-y-2 text-sm text-gray-300">
@@ -228,13 +257,13 @@
       <a href="v2/index.html" class="hover:text-gray-300">v2</a>
       <a href="v2/curso/index.html" class="hover:text-gray-300">curso</a>
       <a href="v2/sistema.html" class="hover:text-gray-300">sistema</a>
-      <a href="https://inema.club" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">INEMA.CLUB ↗</a>
+      <a href="https://linnoff88-dev.github.io/arckhe-agenticbasico" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI ↗</a>
     </div>
   </div>
 
-<!-- inema-backlink:v1 -->
-<p style="display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85"><a href="https://www.inema.club/cursos/121-agentic-basico/" style="color:inherit;text-decoration:underline">Ficha completa deste curso no INEMA.CLUB</a> · <a href="https://www.inema.club/aprender-inteligencia-artificial/" style="color:inherit;text-decoration:underline">Guia: como aprender inteligência artificial</a></p>
-<!-- /inema-backlink:v1 -->
+<!-- arckhe-backlink:v1 -->
+<p style="display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85"><a href="https://linnoff88-dev.github.io/arckhe-agenticbasico/cursos/121-agentic-basico/" style="color:inherit;text-decoration:underline">Ficha completa deste curso no ARCKHÉ AI</a> · <a href="https://linnoff88-dev.github.io/arckhe-agenticbasico/aprender-inteligencia-artificial/" style="color:inherit;text-decoration:underline">Guia: como aprender inteligência artificial</a></p>
+<!-- /arckhe-backlink:v1 -->
 </footer>
 
 </body>

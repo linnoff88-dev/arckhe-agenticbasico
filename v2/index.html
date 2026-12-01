@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Agentic AI · v2 — Hub</title>
@@ -25,6 +26,34 @@
   .ring-glow { box-shadow: 0 0 0 1px rgba(255,255,255,.06), 0 30px 80px -30px rgba(250,204,21,.4); }
   .float { animation: float 6s ease-in-out infinite; }
   @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
 </style>
 </head>
 <body class="bg-ink text-gray-100 dark">
@@ -44,7 +73,7 @@
       <a href="../v1/index.html" class="px-3 py-2 rounded hover:bg-white/5">v1</a>
       <a href="../v2/index.html" class="px-3 py-2 rounded bg-yellow-400/20 text-yellow-400 font-semibold">v2</a>
       <a href="sistema.html" class="px-3 py-2 rounded bg-yellow-400 text-black font-semibold hover:bg-yellow-300">Sistema →</a>
-      <a href="https://inema.club" target="_blank" rel="noopener" class="px-3 py-2 rounded text-sky-400 hover:bg-sky-400/10">INEMA.CLUB ↗</a>
+      <a href="https://linnoff88-dev.github.io/arckhe-agenticbasico" target="_blank" rel="noopener" class="px-3 py-2 rounded text-sky-400 hover:bg-sky-400/10">ARCKHÉ AI ↗</a>
     </div>
   </div>
 </nav>
@@ -70,7 +99,7 @@
 
     <!-- mini stats -->
     <div class="mt-14 grid grid-cols-3 md:grid-cols-4 gap-4 max-w-3xl mx-auto text-sm">
-      <div class="bg-panel/60 border border-line rounded-xl p-4"><div class="text-2xl font-bold text-yellow-400">3</div><div class="text-gray-500">trilhas INEMA</div></div>
+      <div class="bg-panel/60 border border-line rounded-xl p-4"><div class="text-2xl font-bold text-yellow-400">3</div><div class="text-gray-500">trilhas ARCKHÉ AI</div></div>
       <div class="bg-panel/60 border border-line rounded-xl p-4"><div class="text-2xl font-bold text-sky-400">9</div><div class="text-gray-500">módulos completos</div></div>
       <div class="bg-panel/60 border border-line rounded-xl p-4"><div class="text-2xl font-bold text-emerald-400">4</div><div class="text-gray-500">agentes simultâneos</div></div>
       <div class="hidden md:block bg-panel/60 border border-line rounded-xl p-4"><div class="text-2xl font-bold text-purple-400">∞</div><div class="text-gray-500">agentes seus</div></div>
@@ -109,12 +138,12 @@
         <div class="mt-5 text-yellow-400 font-semibold text-sm">Abrir v1 →</div>
       </a>
 
-      <!-- Opção B: Curso completo (INEMA) -->
+      <!-- Opção B: Curso completo (ARCKHÉ AI) -->
       <a href="curso/index.html" class="hover-lift block bg-panel border border-line rounded-2xl p-8 ring-glow">
         <div class="flex items-center gap-3 mb-4">
           <div class="w-12 h-12 rounded-xl bg-sky-400/15 grid place-items-center text-2xl">📚</div>
           <div>
-            <div class="font-bold text-xl">Curso Completo INEMA</div>
+            <div class="font-bold text-xl">Curso Completo ARCKHÉ AI</div>
             <div class="text-xs text-gray-500">3 trilhas · 9 módulos · ~3h</div>
           </div>
         </div>
@@ -194,7 +223,7 @@
     <div class="grid md:grid-cols-3 gap-5">
       <div class="bg-panel border border-line rounded-2xl p-6">
         <div class="text-3xl">📚</div>
-        <div class="font-bold mt-3">Curso completo INEMA</div>
+        <div class="font-bold mt-3">Curso completo ARCKHÉ AI</div>
         <p class="text-sm text-gray-400 mt-2">3 trilhas estruturadas (Anatomia, Construção, Operação) com 9 módulos detalhados, light/dark mode, navegação consistente.</p>
       </div>
       <div class="bg-panel border border-line rounded-2xl p-6">
@@ -269,7 +298,7 @@
 <footer class="border-t border-line py-10 text-center text-xs text-gray-500">
   <div class="max-w-7xl mx-auto px-6">
     <div class="font-bold text-gray-300 mb-2">Agentic.v2</div>
-    <div>curso visual · curso INEMA · arena multi-agente · tudo local no navegador</div>
+    <div>curso visual · curso ARCKHÉ AI · arena multi-agente · tudo local no navegador</div>
     <div class="mt-3 flex justify-center gap-4">
       <a href="../v1/index.html" class="hover:text-gray-300">v1</a>
       <a href="curso/index.html" class="hover:text-gray-300">curso</a>

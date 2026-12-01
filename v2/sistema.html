@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Agentic.Sistema v2 — Multi-Agent Runner</title>
@@ -42,24 +43,24 @@
   .glow-yellow { box-shadow: 0 0 0 1px rgba(250,204,21,.25), 0 8px 28px -8px rgba(250,204,21,.25); }
 
   /* ===== AGENT COLORS ===== */
-  .agent-yellow  { --accent: #facc15; --accent-bg: rgba(250,204,21,.08); }
-  .agent-sky     { --accent: #38bdf8; --accent-bg: rgba(56,189,248,.08); }
+  .agent-yellow  { --accent: #6c67bd; --accent-bg: rgba(250,204,21,.08); }
+  .agent-sky     { --accent: #697B93; --accent-bg: rgba(56,189,248,.08); }
   .agent-emerald { --accent: #34d399; --accent-bg: rgba(52,211,153,.08); }
   .agent-rose    { --accent: #fb7185; --accent-bg: rgba(251,113,133,.08); }
   .agent-purple  { --accent: #c084fc; --accent-bg: rgba(192,132,252,.08); }
-  .agent-amber   { --accent: #fbbf24; --accent-bg: rgba(251,191,36,.08); }
+  .agent-amber   { --accent: #AA85B1; --accent-bg: rgba(251,191,36,.08); }
   .agent-card {
     border: 1px solid #1f2937;
-    border-left: 3px solid var(--accent, #facc15);
+    border-left: 3px solid var(--accent, #6c67bd);
     background: linear-gradient(180deg, var(--accent-bg, rgba(250,204,21,.04)), transparent 40%), #11161d;
   }
-  .agent-dot { background: var(--accent, #facc15); }
-  .agent-text { color: var(--accent, #facc15); }
+  .agent-dot { background: var(--accent, #6c67bd); }
+  .agent-text { color: var(--accent, #6c67bd); }
 
   /* ===== TYPING ===== */
   .typing::after {
     content: '▍';
-    color: #facc15;
+    color: #6c67bd;
     animation: blink 1s steps(2) infinite;
   }
   @keyframes blink { 50% { opacity: 0; } }
@@ -68,7 +69,7 @@
 
   /* ===== TABS ===== */
   .tab-btn { color: #94a3b8; padding: 8px 14px; font-size: 13px; border-bottom: 2px solid transparent; }
-  .tab-btn.active { color: #facc15; border-color: #facc15; }
+  .tab-btn.active { color: #6c67bd; border-color: #6c67bd; }
 
   /* ===== INPUT ===== */
   .field {
@@ -82,10 +83,10 @@
     outline: none;
     transition: all .15s;
   }
-  .field:focus { border-color: #facc15; box-shadow: 0 0 0 3px rgba(250,204,21,.12); }
+  .field:focus { border-color: #6c67bd; box-shadow: 0 0 0 3px rgba(250,204,21,.12); }
   textarea.field { font-family: 'JetBrains Mono', ui-monospace, monospace; line-height: 1.55; resize: vertical; }
   .btn {
-    background: #facc15; color: #0b0f14; font-weight: 600; padding: 8px 14px;
+    background: #6c67bd; color: #0b0f14; font-weight: 600; padding: 8px 14px;
     border-radius: 8px; font-size: 13px; transition: all .15s;
   }
   .btn:hover { background: #fde047; transform: translateY(-1px); }
@@ -97,17 +98,17 @@
 
   /* ===== PIPELINE ===== */
   .pipe-arrow {
-    width: 32px; height: 2px; background: linear-gradient(90deg, #facc15, transparent);
+    width: 32px; height: 2px; background: linear-gradient(90deg, #6c67bd, transparent);
     position: relative;
   }
   .pipe-arrow::after {
-    content: '▶'; color: #facc15; position: absolute; right: -4px; top: -8px; font-size: 12px;
+    content: '▶'; color: #6c67bd; position: absolute; right: -4px; top: -8px; font-size: 12px;
   }
 
   /* ===== FAB ===== */
   .fab {
     position: fixed; right: 28px; bottom: 28px; width: 56px; height: 56px;
-    border-radius: 50%; background: #facc15; color: #0b0f14; font-size: 26px;
+    border-radius: 50%; background: #6c67bd; color: #0b0f14; font-size: 26px;
     box-shadow: 0 12px 30px -6px rgba(250,204,21,.5); transition: all .2s;
     display: flex; align-items: center; justify-content: center; font-weight: 600;
   }
@@ -118,16 +119,44 @@
 
   /* ===== FOCUS ===== */
   button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
-    outline: 2px solid #facc15; outline-offset: 2px;
+    outline: 2px solid #6c67bd; outline-offset: 2px;
   }
 
   /* ===== SCORE BAR ===== */
   .score-bar { height: 4px; background: #1f2937; border-radius: 4px; overflow: hidden; }
-  .score-fill { height: 100%; background: linear-gradient(90deg, #facc15, #34d399); transition: width .4s; }
+  .score-fill { height: 100%; background: linear-gradient(90deg, #6c67bd, #34d399); transition: width .4s; }
 
   /* fade in */
   .fade-in { animation: fadeIn .35s ease; }
   @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
 </style>
 </head>
 <body class="min-h-screen">
@@ -148,7 +177,7 @@
         <a href="../v1/index.html" class="px-2.5 py-1.5 rounded hover:bg-white/5 text-slate-300">v1</a>
         <a href="../v2/index.html" class="px-2.5 py-1.5 rounded hover:bg-white/5 text-slate-300">v2</a>
         <a href="sistema.html" class="px-2.5 py-1.5 rounded bg-yellow-400/20 text-yellow-400 font-semibold">Sistema</a>
-        <a href="https://inema.club" target="_blank" rel="noopener" class="px-2.5 py-1.5 rounded text-sky-400 hover:bg-sky-400/10">INEMA.CLUB ↗</a>
+        <a href="https://linnoff88-dev.github.io/arckhe-agenticbasico" target="_blank" rel="noopener" class="px-2.5 py-1.5 rounded text-sky-400 hover:bg-sky-400/10">ARCKHÉ AI ↗</a>
       </div>
     </div>
 
