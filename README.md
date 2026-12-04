@@ -37,7 +37,7 @@ Diagramas e conceitos de arquitetura agêntica usados como referência:
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-agenticbasico/cursos/121-agentic-basico/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-agenticbasico/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-agenticbasico/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-agenticbasico/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-agenticbasico/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-agenticbasico/)
 <!-- /arckhe-backlink:v1 -->
